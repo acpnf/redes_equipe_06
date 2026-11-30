@@ -1,10 +1,5 @@
-# Previsão de Churn em Telecom com Redes Neurais e Outros Classificadores
+# Previsão de Churn 
 
-Projeto da disciplina de Redes Neurais (CIn/UFPE, Prof. Germano C. Vasconcelos).
-Classificação binária: prever se o cliente abandona a operadora (base *Telco Customer
-Churn*, 7.043 clientes, 19 variáveis independentes).
-
-**Grupo:** [Integrante 1] · [Integrante 2] · [Integrante 3] · [Integrante 4]
 
 ## Para quem vai ler o código
 
