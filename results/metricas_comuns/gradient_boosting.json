@@ -1,0 +1,52 @@
+{
+  "nome": "Gradient Boosting",
+  "data": "2026-11-30T20:27:01",
+  "limiar": 0.5487589101243752,
+  "hiperparametros": {
+    "loss": "log_loss",
+    "criterion": "friedman_mse",
+    "learning_rate": 0.017011586159050147,
+    "n_estimators": 62,
+    "subsample": 0.745053122896415,
+    "min_samples_leaf": 8,
+    "max_depth": 6,
+    "max_features": "sqrt"
+  },
+  "observacoes": "partição 0; seleção: optuna#24; limiar escolhido na validação",
+  "teste": {
+    "ks": 0.53078800296511,
+    "ks_limiar": 0.49552896560197307,
+    "auroc": 0.8423352739811599,
+    "aupr": 0.653816420091473,
+    "mse": 0.17038512729674068,
+    "entropia_cruzada": 0.5196861381450065,
+    "precision": 0.5456,
+    "recall": 0.7333333333333333,
+    "f1": 0.6256880733944954,
+    "acuracia": 0.7676537585421412,
+    "tn": 1007,
+    "fp": 284,
+    "fn": 124,
+    "tp": 341,
+    "limiar": 0.5487589101243752,
+    "n": 1756
+  },
+  "validacao": {
+    "ks": 0.5314645156120623,
+    "ks_limiar": 0.5487589101243752,
+    "auroc": 0.8351084430673896,
+    "aupr": 0.6437848891860201,
+    "mse": 0.17248584911366388,
+    "entropia_cruzada": 0.5242882227461517,
+    "precision": 0.5593495934959349,
+    "recall": 0.7413793103448276,
+    "f1": 0.6376274328081557,
+    "acuracia": 0.7772079772079772,
+    "tn": 1020,
+    "fp": 271,
+    "fn": 120,
+    "tp": 344,
+    "limiar": 0.5487589101243752,
+    "n": 1755
+  }
+}

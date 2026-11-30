@@ -1,0 +1,27 @@
+{
+ "cramers_v": {
+  "gender": 0.008439634724662446,
+  "SeniorCitizen": 0.1511808765420195,
+  "Partner": 0.14881177073881965,
+  "Dependents": 0.16310683991867314,
+  "PhoneService": 0.01077747838882472,
+  "PaperlessBilling": 0.19056267781486458,
+  "MultipleLines": 0.04196057790214556,
+  "InternetService": 0.32290375845720415,
+  "OnlineSecurity": 0.3472852618490127,
+  "OnlineBackup": 0.29208090168247924,
+  "DeviceProtection": 0.281379657969436,
+  "TechSupport": 0.342788918561885,
+  "StreamingTV": 0.23086987020320476,
+  "StreamingMovies": 0.23129360174878777,
+  "Contract": 0.40992580319781813,
+  "PaymentMethod": 0.3028429024200093
+ },
+ "churn_rate": 0.2644922375729953,
+ "n": 7021,
+ "by_contract": {
+  "Month-to-month": 0.42642097067220347,
+  "One year": 0.11269517990495587,
+  "Two year": 0.02831858407079646
+ }
+}
