@@ -1,14 +1,5 @@
 # Previsão de Churn em Telecom
 
-Projeto da disciplina **IF702 – Redes Neurais** (CIn-UFPE), Prof. Germano C. Vasconcelos.
-
-**Grupo:** [Integrante 1] · [Integrante 2] · [Integrante 3] · [Integrante 4]
-
-O objetivo é prever se um cliente de uma operadora de telecomunicações vai cancelar o serviço
-(*churn*). Comparamos 9 classificadores (redes neurais, KANs, transformer, modelos de fundação
-tabulares e gradient boosting) usando o **KS** como métrica principal, em 10 partições
-independentes dos dados.
-
 **Para uma leitura rápida, abra `notebooks/projeto_churn.ipynb`:** ele percorre todos os
 experimentos na ordem da apresentação, com as tabelas e os gráficos.
 
