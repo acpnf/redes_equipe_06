@@ -17,14 +17,13 @@ experimentos na ordem da apresentação, com as tabelas e os gráficos.
 ## 1. Estrutura das pastas
 
 ```
-prevision_churn/
+redes/
 ├── dados/          base de dados
 ├── codigo/         código compartilhado (dados, modelos, métricas)
 ├── experimentos/   um script por experimento (E0 a E8)
 ├── notebooks/      notebook com todo o projeto e exemplo de uso das métricas
 ├── resultados/     saídas numéricas dos experimentos
-├── figuras/        gráficos usados na apresentação
-├── registros/      saída das execuções finais (logs)
+├── figuras/        gráficos (gerados ao rodar o notebook ou os scripts)
 └── requirements.txt
 ```
 
@@ -83,6 +82,9 @@ Um script por etapa do projeto, numerados na ordem de execução.
 | `metricas_comuns/` | um resultado por modelo no formato do `metricas.py` e a comparação entre eles |
 
 ### `figuras/`
+Não fica no repositório: é criada ao rodar o `projeto_churn.ipynb` (~40 s) ou os scripts E0, E5, E6 e E8,
+a partir dos resultados salvos.
+
 | Arquivo | Conteúdo |
 |---|---|
 | `eda_categoricas.png`, `eda_numericas.png` | análise exploratória |
@@ -95,20 +97,18 @@ Um script por etapa do projeto, numerados na ordem de execução.
 | `matrizes_confusao_limiar_validacao.png` | matrizes de confusão com o limiar da validação |
 | `ks_<modelo>.png`, `painel_<modelo>.png` | curva do KS e painel (KS, ROC, matriz) de cada modelo |
 
-### `registros/`
-| Arquivo | Conteúdo |
-|---|---|
+---|---|
 | `e4_<modelo>.log` | saída da avaliação final: KS, limiar e tempo de cada partição |
 
 ---
 
 ## 2. Como rodar
 
-Não é preciso rodar nada para ver os resultados: eles já estão em `resultados/` e `figuras/`.
+Não é preciso treinar nada para ver os resultados: eles já estão em `resultados/`. O notebook gera as figuras a partir deles.
 
 ### Pelo notebook (recomendado)
 Abra `notebooks/projeto_churn.ipynb` (Jupyter ou Google Colab) e execute tudo.
-* Com `RODAR = False` (padrão), ele lê os resultados salvos e refaz as análises leves (~40 s).
+* Com `RODAR = False` (padrão), ele lê os resultados salvos, refaz as análises leves e gera as figuras (~40 s).
 * Com `RODAR = True`, também executa os experimentos pesados (várias horas no total).
 * No Colab, preencha `REPO_URL` com o link deste repositório.
 
