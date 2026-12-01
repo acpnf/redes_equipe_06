@@ -98,14 +98,7 @@ Não é preciso treinar nada para ver os resultados: eles já estão em `resulta
 Abra `notebooks/projeto_churn.ipynb` (Jupyter ou Google Colab) e execute tudo.
 * Com `RODAR = False` (padrão), ele lê os resultados salvos, refaz as análises leves e gera as figuras (~40 s).
 * Com `RODAR = True`, também executa os experimentos pesados (várias horas no total).
-* No Colab: abra o notebook (*Arquivo → Abrir notebook → GitHub*) e, antes de executar, rode numa célula nova:
-  ```python
-  %cd /content
-  !rm -rf /content/redes_equipe_06
-  !git clone https://github.com/acpnf/redes_equipe_06.git
-  %cd /content/redes_equipe_06/notebooks
-  ```
-  O `rm -rf` apaga uma cópia anterior, para a célula poder ser rodada de novo sem clonar uma pasta dentro da outra.
+* No Colab: abra o notebook (*Arquivo → Abrir notebook → GitHub*, link do repositório) e execute tudo. Ele baixa o projeto sozinho.
 
 ### Pelos scripts
 ```bash
