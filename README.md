@@ -89,7 +89,7 @@ a partir dos resultados salvos.
 | `ks_<modelo>.png`, `painel_<modelo>.png` | curva do KS e painel (KS, ROC, matriz) de cada modelo |
 
 ---|---|
-| `e4_<modelo>.log` | saída da avaliação final: KS, limiar e tempo de cada partição |
+
 
 ---
 
@@ -101,7 +101,7 @@ Não é preciso treinar nada para ver os resultados: eles já estão em `resulta
 Abra `notebooks/projeto_churn.ipynb` (Jupyter ou Google Colab) e execute tudo.
 * Com `RODAR = False` (padrão), ele lê os resultados salvos, refaz as análises leves e gera as figuras (~40 s).
 * Com `RODAR = True`, também executa os experimentos pesados (várias horas no total).
-* No Colab, basta clonar o repositório (`!git clone git@github.com:acpnf/redes_equipe_06.git`) e abrir o notebook de dentro da pasta clonada.
+* No Colab, basta clonar o repositório (`!git clone https://github.com/acpnf/redes_equipe_06.git`) e abrir o notebook de dentro da pasta clonada.
 
 ### Pelos scripts
 ```bash
