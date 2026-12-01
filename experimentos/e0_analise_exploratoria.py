@@ -28,6 +28,7 @@ for a, c in zip(axes.ravel(), top):
     a.set_yticks(range(len(r)), r.index, fontsize=8); a.set_xlim(0, 0.7)
     a.set_title(f"{c}  (V de Cramér = {cv[c]:.2f})", fontsize=10)
 fig.suptitle(f"Taxa de churn por categoria — 6 variáveis mais associadas (linha tracejada: média {base:.1%})", y=1.01)
+(ROOT / "figuras").mkdir(exist_ok=True)  # cria a pasta de figuras
 fig.tight_layout(); fig.savefig(ROOT / "figuras" / "eda_categoricas.png"); plt.close(fig)
 fig, axes = plt.subplots(1, 3, figsize=(13, 3.4))
 for a, c in zip(axes, ["tenure", "MonthlyCharges", "TotalCharges"]):

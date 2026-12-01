@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 import metricas as mt
 
 RESULTS, FIG = ROOT / "resultados", ROOT / "figuras"
+FIG.mkdir(exist_ok=True)  # cria a pasta de figuras
 PASTA = RESULTS / "metricas_comuns"
 NAMES = {"mlp": "MLP (Optuna)", "mlp_base": "MLP base 1x10", "gb": "Gradient Boosting", "xgb": "XGBoost",
          "stab": "STab", "kan": "KAN", "tabkan": "TabKAN", "tabpfn": "TabPFN v2", "mitra": "Mitra"}
