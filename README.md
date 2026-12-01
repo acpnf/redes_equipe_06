@@ -8,7 +8,7 @@ experimentos na ordem da apresentação, com as tabelas e os gráficos.
 ## 1. Estrutura das pastas
 
 ```
-redes/
+redes_equipe_06/
 ├── dados/          base de dados
 ├── codigo/         código compartilhado (dados, modelos, métricas)
 ├── experimentos/   um script por experimento (E0 a E8)
@@ -88,20 +88,21 @@ a partir dos resultados salvos.
 | `matrizes_confusao_limiar_validacao.png` | matrizes de confusão com o limiar da validação |
 | `ks_<modelo>.png`, `painel_<modelo>.png` | curva do KS e painel (KS, ROC, matriz) de cada modelo |
 
----|---|
-
-
 ---
 
 ## 2. Como rodar
 
 Não é preciso treinar nada para ver os resultados: eles já estão em `resultados/`. O notebook gera as figuras a partir deles.
 
-### Pelo notebook 
+### Pelo notebook
 Abra `notebooks/projeto_churn.ipynb` (Jupyter ou Google Colab) e execute tudo.
 * Com `RODAR = False` (padrão), ele lê os resultados salvos, refaz as análises leves e gera as figuras (~40 s).
 * Com `RODAR = True`, também executa os experimentos pesados (várias horas no total).
-* No Colab, basta clonar o repositório (`!git clone https://github.com/acpnf/redes_equipe_06.git`) e abrir o notebook de dentro da pasta clonada.
+* No Colab: abra o notebook (*Arquivo → Abrir notebook → GitHub*) e, antes de executar, rode numa célula nova:
+  ```python
+  !git clone https://github.com/acpnf/redes_equipe_06.git
+  %cd redes_equipe_06/notebooks
+  ```
 
 ### Pelos scripts
 ```bash
